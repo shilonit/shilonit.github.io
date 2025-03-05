@@ -18,7 +18,6 @@
 			<platform>all</platform>
 		</extension>
 	</addon>
-
 	<addon id="plugin.video.tvisrael" name="טלוויזיה ישראל" version="2.1.6" provider-name="shilonit">
 		<requires>
 			<import addon="script.module.requests"/>
@@ -48,6 +47,7 @@
 			</supportedcontent>
 		</extension>
 	</addon>
+
 	<addon id="plugin.video.idanplus" name="עידן+ פלוס" version="3.7.6" provider-name="Fishenzon">
 		<requires>
 			<import addon="script.module.requests"/>
